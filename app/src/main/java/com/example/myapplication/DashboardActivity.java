@@ -13,6 +13,12 @@ public class DashboardActivity extends Activity {
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_dashboard);
+        TextView studentsCard = findViewById(R.id.studentsCard);
+
+        studentsCard.setOnClickListener(v -> {
+            Intent intent = new Intent(DashboardActivity.this, StudentListActivity.class);
+            startActivity(intent);
+        });
 
         TextView attendance = findViewById(R.id.attendanceCard);
         TextView courses = findViewById(R.id.coursesCard);
