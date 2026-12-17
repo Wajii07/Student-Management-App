@@ -41,4 +41,8 @@ dependencies {
     androidTestImplementation(libs.ext.junit)
     implementation("androidx.recyclerview:recyclerview:1.3.2")
     implementation("com.google.android.material:material:1.12.0")
+    implementation("com.squareup.retrofit2:retrofit:2.11.0")
+    implementation("com.squareup.retrofit2:converter-gson:2.11.0")
+    implementation("org.osmdroid:osmdroid-android:6.1.20")
+    implementation("com.google.mlkit:text-recognition:16.0.1")
 }

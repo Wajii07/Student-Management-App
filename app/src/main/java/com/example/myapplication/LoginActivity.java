@@ -27,6 +27,7 @@ public class LoginActivity extends Activity {
         TextView forgotLink = findViewById(R.id.forgotLink);
 
         loginButton.setOnClickListener(v -> {
+
             String email = emailInput.getText().toString().trim();
             String password = passwordInput.getText().toString();
 
@@ -40,6 +41,8 @@ public class LoginActivity extends Activity {
                 passwordInput.setError("Password is required");
                 passwordInput.requestFocus();
             } else {
+                SessionManager sessionManager = new SessionManager(LoginActivity.this);
+                sessionManager.saveLogin(email);
                 Intent intent = new Intent(
                         LoginActivity.this,
                         DashboardActivity.class
