@@ -85,3 +85,49 @@ GitHub: https://github.com/Wajii07/Student-Management-App
 ## Author
 
 Student Management App — Android Application Development Assignment 2
+
+## Assignment 4 — Advanced Android Components
+
+The Student Hub application has been extended with advanced
+Android features using Java and XML.
+
+### New Features
+
+- SharedPreferences for persistent login sessions and profile data.
+- SQLite database with complete CRUD operations.
+- External data synchronization using MockAPI.
+- REST API integration using Retrofit and Gson.
+- GET, POST, PUT and DELETE API testing using Postman.
+- WebView mini browser with navigation and loading controls.
+- Interactive OpenStreetMap integration using osmdroid.
+- Academic alerts and custom local notifications.
+- AI-based image-to-text extraction using Google ML Kit OCR.
+
+### Technologies Used
+
+- Java
+- XML
+- Android Studio
+- SharedPreferences
+- SQLite
+- RecyclerView
+- Retrofit
+- Gson
+- MockAPI
+- Postman
+- WebView
+- OpenStreetMap
+- Google ML Kit
+
+### Implementation Notes
+
+- SQLite provides permanent offline student storage.
+- Cloud synchronization is manual and one-way.
+- MockAPI is used with fictional demonstration records.
+- Map integration uses predefined demonstration coordinates.
+- Notifications are instant local notifications.
+- OCR uses a pre-trained on-device text recognition model.
+
+This assignment continues the same Student Management App
+developed in Assignments 2 and 3.
+
